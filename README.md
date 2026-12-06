@@ -62,7 +62,7 @@ python -m venv venv
 venv\Scripts\activate
 
 # 2. Install dependencies
-pip install -r requirements.txt
+pip install -r requirements-pipeline.txt
 
 # 3. Put the raw dataset CSV in the dataset/ folder, then run the pipeline
 python src/prepare_real_data.py
