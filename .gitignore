@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.vscode/
+dataset/1429_1*.csv
+dataset/customer_reviews_synthetic.csv
