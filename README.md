@@ -4,6 +4,8 @@ An end-to-end NLP project that analyses real Amazon customer reviews using a tra
 
 ![Dashboard](reports/screenshots/dashboard.png)
 
+**Live demo:** https://genai-review-insights.streamlit.app
+
 ## What it does
 
 - Cleans and prepares 5,000 real Amazon product reviews (Kindle, Fire Tablet, Echo, Fire TV)
